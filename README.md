@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0941-valid-mountain-array](https://github.com/Suleman758/leetcode_Problem_solving/tree/master/0941-valid-mountain-array) |
 | [0942-di-string-match](https://github.com/Suleman758/leetcode_Problem_solving/tree/master/0942-di-string-match) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Suleman758/leetcode_Problem_solving/tree/master/0944-delete-columns-to-make-sorted) |
+| [0953-verifying-an-alien-dictionary](https://github.com/Suleman758/leetcode_Problem_solving/tree/master/0953-verifying-an-alien-dictionary) |
 ## Two Pointers
 |  |
 | ------- |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0888-fair-candy-swap](https://github.com/Suleman758/leetcode_Problem_solving/tree/master/0888-fair-candy-swap) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Suleman758/leetcode_Problem_solving/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0929-unique-email-addresses](https://github.com/Suleman758/leetcode_Problem_solving/tree/master/0929-unique-email-addresses) |
+| [0953-verifying-an-alien-dictionary](https://github.com/Suleman758/leetcode_Problem_solving/tree/master/0953-verifying-an-alien-dictionary) |
 ## Math
 |  |
 | ------- |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/Suleman758/leetcode_Problem_solving/tree/master/0929-unique-email-addresses) |
 | [0942-di-string-match](https://github.com/Suleman758/leetcode_Problem_solving/tree/master/0942-di-string-match) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Suleman758/leetcode_Problem_solving/tree/master/0944-delete-columns-to-make-sorted) |
+| [0953-verifying-an-alien-dictionary](https://github.com/Suleman758/leetcode_Problem_solving/tree/master/0953-verifying-an-alien-dictionary) |
 ## Trie
 |  |
 | ------- |
